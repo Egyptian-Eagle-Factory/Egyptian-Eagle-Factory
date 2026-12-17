@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="النسر المصري - تشكيلة ملابس حريمي ورجالي وسويت بانتس وأطفال من صناعة مصرية.">
+
+  <title>النسر المصري | Egyptian Eagle Factory</title>
+
+  <!-- Logo in browser tab -->
+  <link rel="icon" type="image/jpeg" href="./eagle-logo.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- JavaScript -->
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="announcement">
+    النسر المصري — جودة وفخر الصناعة المصرية
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="brand" id="brandHomeLink" href="#home" aria-label="النسر المصري - الرئيسية">
+      <img class="brand-logo" src="./eagle-logo.jpg" alt="لوجو النسر المصري">
+      <span>
+        <strong>النسر المصري</strong>
+        <small>EGYPTIAN EAGLE FACTORY</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="nav" id="mainNav">
+      <a href="#home" data-nav="home">الرئيسية</a>
+      <a href="#products" data-filter="women">حريمي</a>
+      <a href="#products" data-filter="men">رجالي</a>
+      <a href="#products" data-filter="sweatpants">سويت بانتس</a>
+      <a href="#products" data-filter="kids">أطفال</a>
+      <a href="#connect" data-nav="connect">روابطنا</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="header-login-btn" id="openLoginPageBtn" type="button" aria-label="لوج إن">
+        لوج إن
+      </button>
+
+      <button class="header-cta cart-trigger" id="openCartBtn" type="button" aria-label="فتح السلة">
+        <span>السلة</span>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- الصفحة 1: المتجر الرئيسي -->
+    <div id="storefrontView">
+
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">EGYPTIAN EAGLE COLLECTION</p>
+
+          <h1>
+            كن مختلفًا.<br>
+            <span>كن النسر المصري.</span>
+          </h1>
+
+          <p class="hero-text">
+            اكتشف تشكيلتنا من الملابس المختارة بعناية،
+            بجودة تليق بيك وفخر الصناعة المصرية.
+          </p>
+
+          <a class="gold-button" href="#products">
+            اكتشف المجموعة <span>←</span>
+          </a>
+        </div>
+
+        <div class="hero-image-wrap">
+          <img
+            src="./eagle-logo.jpg"
+            alt="شعار مصنع النسر المصري Egyptian Eagle Factory"
+            class="hero-image"
+          >
+          <span class="image-stamp">MADE IN EGYPT</span>
+        </div>
+      </section>
+
+      <!-- Products -->
+      <section class="collection" id="products">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">OUR COLLECTION</p>
+            <h2>اختار إطلالتك</h2>
+          </div>
+          <p>قطع مميزة وتفاصيل معمولة بحب.</p>
+        </div>
+
+        <!-- Filters and Search -->
+        <div class="toolbar">
+
+          <div class="filters" id="filters">
+            <button class="filter-btn active" data-filter="women" type="button">
+              <span class="filter-count" data-count-for="women"></span>
+              <span>حريمي</span>
+            </button>
+            <button class="filter-btn" data-filter="men" type="button">
+              <span class="filter-count" data-count-for="men"></span>
+              <span>رجالي</span>
+            </button>
+            <button class="filter-btn" data-filter="sweatpants" type="button">
+              <span class="filter-count" data-count-for="sweatpants"></span>
+              <span>سويت بانتس</span>
+            </button>
+            <button class="filter-btn" data-filter="kids" type="button">
+              <span class="filter-count" data-count-for="kids"></span>
+              <span>أطفال</span>
+            </button>
+          </div>
+
+          <label class="search-box">
+            <span>⌕</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="ابحث (بنطلون بناتي، شروال، سويت بانس...)"
+            >
+          </label>
+
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="productGrid">
+
+          <!-- خانة حريمي (330 ج.م) -->
+          <article class="product-card" data-category="women" data-name="بنطلون جينز حريمي كحلي غامق" data-price="330" data-color="كحلي غامق">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_22-50-41.jpg" alt="بنطلون جينز حريمي كحلي غامق" loading="lazy">
+              <span class="product-tag">330 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>بنطلون جينز حريمي</h3>
+                <p>كحلي غامق • 330 ج.م</p>
+              </div>
+              <span class="product-type">حريمي</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="women" data-name="بنطلون جينز حريمي أزرق فاتح" data-price="330" data-color="أزرق فاتح">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_22-50-40.jpg" alt="بنطلون جينز حريمي أزرق فاتح" loading="lazy">
+              <span class="product-tag">330 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>بنطلون جينز حريمي</h3>
+                <p>أزرق فاتح • 330 ج.م</p>
+              </div>
+              <span class="product-type">حريمي</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="women" data-name="بنطلون جينز وايد ليج حريمي رمادي مزرق" data-price="330" data-color="رمادي مزرق">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_22-50-30.jpg" alt="بنطلون جينز وايد ليج حريمي رمادي مزرق" loading="lazy">
+              <span class="product-tag">330 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>بنطلون جينز وايد ليج حريمي</h3>
+                <p>رمادي مزرق • 330 ج.م</p>
+              </div>
+              <span class="product-type">حريمي</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="women" data-name="بنطلون جينز وايد ليج حريمي ثلجي" data-price="330" data-color="ثلجي">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_22-50-50.jpg" alt="بنطلون جينز وايد ليج حريمي ثلجي" loading="lazy">
+              <span class="product-tag">330 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>بنطلون جينز وايد ليج حريمي</h3>
+                <p>ثلجي • 330 ج.م</p>
+              </div>
+              <span class="product-type">حريمي</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="women" data-name="بنطلون جينز وايد ليج حريمي أزرق متوسط" data-price="330" data-color="أزرق متوسط">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_22-50-49.jpg" alt="بنطلون جينز وايد ليج حريمي أزرق متوسط" loading="lazy">
+              <span class="product-tag">330 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>بنطلون جينز وايد ليج حريمي</h3>
+                <p>أزرق متوسط • 330 ج.م</p>
+              </div>
+              <span class="product-type">حريمي</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="women" data-name="بنطلون جينز بالون حريمي أزرق" data-price="330" data-color="أزرق">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_22-50-47.jpg" alt="بنطلون جينز بالون حريمي أزرق" loading="lazy">
+              <span class="product-tag">330 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>بنطلون جينز بالون حريمي</h3>
+                <p>أزرق • 330 ج.م</p>
+              </div>
+              <span class="product-type">حريمي</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="women" data-name="بنطلون جينز وايد ليج حريمي أزرق داكن" data-price="330" data-color="أزرق داكن">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_22-50-46.jpg" alt="بنطلون جينز وايد ليج حريمي أزرق داكن" loading="lazy">
+              <span class="product-tag">330 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>بنطلون جينز وايد ليج حريمي</h3>
+                <p>أزرق داكن • 330 ج.م</p>
+              </div>
+              <span class="product-type">حريمي</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="women" data-name="بنطلون جينز بالون حريمي ثلجي" data-price="330" data-color="ثلجي">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_22-50-44.jpg" alt="بنطلون جينز بالون حريمي ثلجي" loading="lazy">
+              <span class="product-tag">330 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>بنطلون جينز بالون حريمي</h3>
+                <p>ثلجي • 330 ج.م</p>
+              </div>
+              <span class="product-type">حريمي</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="women" data-name="بنطلون جينز حريمي رمادي" data-price="330" data-color="رمادي">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_22-50-43.jpg" alt="بنطلون جينز حريمي رمادي" loading="lazy">
+              <span class="product-tag">330 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>بنطلون جينز حريمي</h3>
+                <p>رمادي • 330 ج.م</p>
+              </div>
+              <span class="product-type">حريمي</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="women" data-name="بنطلون جينز بالون حريمي كحلي" data-price="330" data-color="كحلي">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_22-50-42.jpg" alt="بنطلون جينز بالون حريمي كحلي" loading="lazy">
+              <span class="product-tag">330 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>بنطلون جينز بالون حريمي</h3>
+                <p>كحلي • 330 ج.م</p>
+              </div>
+              <span class="product-type">حريمي</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <!-- خانة سويت بانتس (250 ج.م) -->
+          <article class="product-card" data-category="sweatpants" data-name="سويت بانت بني" data-price="250" data-color="بني">
+            <div class="product-image">
+              <img src="./eagle-store-images/photo_2026-12-15_23-28-25.jpg" alt="سويت بانت بني" loading="lazy">
+              <span class="product-tag">250 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>سويت بانت</h3>
+                <p>بني • 250 ج.م</p>
+              </div>
+              <span class="product-type">سويت بانتس</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="sweatpants" data-name="سويت بانت أسود" data-price="250" data-color="أسود">
+            <div class="product-image">
+              <img src="./eagle-store-images/product-07.webp" alt="سويت بانت أسود" loading="lazy">
+              <span class="product-tag">250 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>سويت بانت</h3>
+                <p>أسود • 250 ج.م</p>
+              </div>
+              <span class="product-type">سويت بانتس</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="sweatpants" data-name="سويت بانت رمادي" data-price="250" data-color="رمادي">
+            <div class="product-image">
+              <img src="./eagle-store-images/product-06.webp" alt="سويت بانت رمادي" loading="lazy">
+              <span class="product-tag">250 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>سويت بانت</h3>
+                <p>رمادي • 250 ج.م</p>
+              </div>
+              <span class="product-type">سويت بانتس</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <!-- خانة أطفال (170 ج.م) -->
+          <article class="product-card" data-category="kids" data-name="سويت بانت Merry Christmas أسود" data-price="170" data-color="أسود">
+            <div class="product-image">
+              <img src="./eagle-store-images/product-01.webp" alt="سويت بانت Merry Christmas أسود" loading="lazy">
+              <span class="product-tag">170 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>سويت بانت Merry Christmas</h3>
+                <p>أسود • 170 ج.م</p>
+              </div>
+              <span class="product-type">أطفال</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="kids" data-name="سويت بانت Merry Christmas بني" data-price="170" data-color="بني">
+            <div class="product-image">
+              <img src="./eagle-store-images/product-02.webp" alt="سويت بانت Merry Christmas بني" loading="lazy">
+              <span class="product-tag">170 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>سويت بانت Merry Christmas</h3>
+                <p>بني • 170 ج.م</p>
+              </div>
+              <span class="product-type">أطفال</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="kids" data-name="سويت بانت Merry Christmas نبيتي" data-price="170" data-color="نبيتي">
+            <div class="product-image">
+              <img src="./eagle-store-images/product-03.webp" alt="سويت بانت Merry Christmas نبيتي" loading="lazy">
+              <span class="product-tag">170 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>سويت بانت Merry Christmas</h3>
+                <p>نبيتي • 170 ج.م</p>
+              </div>
+              <span class="product-type">أطفال</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+          <article class="product-card" data-category="kids" data-name="سويت بانت Merry Christmas رمادي" data-price="170" data-color="رمادي">
+            <div class="product-image">
+              <img src="./eagle-store-images/product-04.webp" alt="سويت بانت Merry Christmas رمادي" loading="lazy">
+              <span class="product-tag">170 ج.م</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>سويت بانت Merry Christmas</h3>
+                <p>رمادي • 170 ج.م</p>
+              </div>
+              <span class="product-type">أطفال</span>
+            </div>
+            <button class="add-to-cart-btn" type="button">أضف للسلة +</button>
+          </article>
+
+        </div>
+
+        <p class="empty-state" id="emptyState" hidden>
+          مفيش منتجات في الخانة دي حاليًا.
+        </p>
+
+      </section>
+
+      <!-- Brand Story & Social Hub -->
+      <section class="brand-story" id="connect">
+        <img class="story-logo" src="./eagle-logo.jpg" alt="شعار النسر المصري">
+
+        <p class="eyebrow">EGYPTIAN EAGLE FACTORY</p>
+
+        <h2>صناعة مصرية. جودة نفتخر بيها.</h2>
+
+        <p>
+          كل قنواتنا ومنصاتنا ووسائل التواصل الرسمية لمصنع النسر المصري في مكان واحد.
+        </p>
+
+        <!-- أيقونات دائرية للمنصات -->
+        <div class="circle-socials" aria-label="منصات التواصل الاجتماعي">
+          <a class="circle-social-btn" href="https://linktr.ee/Egyptian.Eagle.Factory.EEF?utm_source=linktree_profile_share<sid=d5d21cca-5cc9-449c-823b-0e787bb5261f" target="_blank" rel="noopener" title="YouTube - النسر المصري" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </a>
+
+          <a class="circle-social-btn" href="https://linktr.ee/Egyptian.Eagle.Factory.EEF?utm_source=linktree_profile_share<sid=d5d21cca-5cc9-449c-823b-0e787bb5261f" target="_blank" rel="noopener" title="Facebook - النسر المصري" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.5v3.2h2.8V22h3.2z"/></svg>
+          </a>
+
+          <a class="circle-social-btn" href="https://linktr.ee/Egyptian.Eagle.Factory.EEF?utm_source=linktree_profile_share<sid=d5d21cca-5cc9-449c-823b-0e787bb5261f" target="_blank" rel="noopener" title="Instagram - النسر المصري" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zm4.2 3.2A4.8 4.8 0 1 1 7.2 12 4.8 4.8 0 0 1 12 7.2zm0 2A2.8 2.8 0 1 0 14.8 12 2.8 2.8 0 0 0 12 9.2zm5.1-3.3a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z"/></svg>
+          </a>
+
+          <a class="circle-social-btn" href="https://linktr.ee/Egyptian.Eagle.Factory.EEF?utm_source=linktree_profile_share<sid=d5d21cca-5cc9-449c-823b-0e787bb5261f" target="_blank" rel="noopener" title="TikTok - النسر المصري" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.4a4.8 4.8 0 0 1-3.2-1.1V15a6.5 6.5 0 1 1-5.6-6.4v3.4a3.1 3.1 0 1 0 2.2 3V2h3.4a4.8 4.8 0 0 0 3.2 4v1.4z"/></svg>
+          </a>
+
+          <a class="circle-social-btn" href="https://t.me/EgyptianEagleFactory" target="_blank" rel="noopener" title="Telegram - النسر المصري" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.2 2.8 11.4c-1.3.5-1.3 1.2-.2 1.6l4.8 1.5 11.1-7c.5-.3 1-.1.6.2l-9 8.1-.3 4.9c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.2-.5-1.7-1.4-1.3z"/></svg>
+          </a>
+
+          <a class="circle-social-btn" href="https://linktr.ee/Egyptian.Eagle.Factory.EEF?utm_source=linktree_profile_share<sid=d5d21cca-5cc9-449c-823b-0e787bb5261f" target="_blank" rel="noopener" title="X - النسر المصري" aria-label="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.2 2h3.1l-6.8 7.8L22.5 22h-6.3l-4.9-6.4L5.7 22H2.6l7.3-8.4L2.2 2h6.4l4.4 5.9L18.2 2zm-1.1 18.1h1.7L7.7 3.8H5.9l11.2 16.3z"/></svg>
+          </a>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- صفحة اللوج إن: تسجيل دخول أو إنشاء حساب جديد -->
+    <section class="auth-page" id="authPage" hidden aria-label="لوج إن">
+      <div class="auth-card">
+        <div class="auth-top">
+          <div>
+            <p class="eyebrow">EGYPTIAN EAGLE • LOGIN</p>
+            <h2>لوج إن</h2>
+          </div>
+          <button class="back-btn" id="backFromAuthBtn" type="button">← رجوع للمتجر</button>
+        </div>
+
+        <div class="auth-tabs" role="tablist">
+          <button class="auth-tab active" id="loginTabBtn" type="button" role="tab" aria-selected="true">
+            تسجيل دخول
+          </button>
+          <button class="auth-tab" id="signupTabBtn" type="button" role="tab" aria-selected="false">
+            إنشاء حساب جديد
+          </button>
+        </div>
+
+        <!-- 1. تسجيل دخول لوحده -->
+        <form class="auth-form" id="loginForm">
+          <label class="field-group">
+            <span>اليوزر نيم أو الإيميل أو رقم التليفون</span>
+            <input type="text" id="loginIdentifier" placeholder="اكتب اليوزر نيم أو الإيميل أو التليفون" required>
+          </label>
+
+          <label class="field-group">
+            <span>الباسورد</span>
+            <input type="password" id="loginPassword" placeholder="الباسورد" required>
+          </label>
+
+          <div class="form-error" id="loginErrorMsg" hidden></div>
+          <div class="auth-success" id="loginSuccessMsg" hidden></div>
+
+          <button class="gold-button submit-order-btn" type="submit">
+            تسجيل دخول
+          </button>
+        </form>
+
+        <!-- 2. إنشاء حساب جديد لوحده -->
+        <form class="auth-form" id="signupForm" hidden>
+          <label class="field-group">
+            <span>الاسم الكامل</span>
+            <input type="text" id="signupFullName" placeholder="الاسم الكامل" required>
+          </label>
+
+          <label class="field-group">
+            <span>رقم التليفون</span>
+            <input type="tel" id="signupPhone" placeholder="01xxxxxxxxx" required>
+          </label>
+
+          <label class="field-group">
+            <span>الباسورد</span>
+            <input type="password" id="signupPassword" minlength="4" placeholder="الباسورد" required>
+          </label>
+
+          <div class="form-error" id="signupErrorMsg" hidden></div>
+          <div class="auth-success" id="signupSuccessMsg" hidden></div>
+
+          <button class="gold-button submit-order-btn" type="submit">
+            إنشاء حساب جديد
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- داش بورد الأدمن -->
+    <section class="admin-dashboard-page" id="adminDashboardPage" hidden aria-label="داش بورد الأدمن">
+      <div class="dash-header">
+        <div>
+          <p class="eyebrow">ADMIN DASHBOARD • EGYPTIAN EAGLE</p>
+          <h2>داش بورد النسر المصري</h2>
+        </div>
+        <div class="dash-actions">
+          <button class="back-btn" id="dashGoStoreBtn" type="button">← المتجر الرئيسي</button>
+          <button class="dash-logout-btn" id="dashLogoutBtn" type="button">خروج من الداش بورد</button>
+        </div>
+      </div>
+
+      <div class="dash-stats-grid">
+        <div class="dash-stat-card">
+          <span>عدد اللي اشتروا / الطلبات</span>
+          <strong id="statOrdersCount">0</strong>
+        </div>
+        <div class="dash-stat-card">
+          <span>إجمالي القطع المشتراة</span>
+          <strong id="statItemsCount">0 قطعة</strong>
+        </div>
+        <div class="dash-stat-card">
+          <span>إجمالي المبيعات</span>
+          <strong id="statRevenueTotal">0 ج.م</strong>
+        </div>
+        <div class="dash-stat-card">
+          <span>طلبات إنستا باي / كاش</span>
+          <strong id="statMethodsBreakdown">0 إنستا باي • 0 كاش</strong>
+        </div>
+      </div>
+
+      <div class="dash-table-wrap">
+        <div class="dash-table-head">
+          <div>
+            <h3>تفاصيل اللي اشتروا وإيه الحاجات اللي اشتريت</h3>
+          </div>
+          <div class="dash-filter-group">
+            <button class="dash-chip active" data-order-filter="all" type="button">الكل</button>
+            <button class="dash-chip" data-order-filter="instapay" type="button">إنستا باي</button>
+            <button class="dash-chip" data-order-filter="cash" type="button">كاش</button>
+            <button class="dash-clear-btn" id="clearOrdersLogBtn" type="button">مسح السجل</button>
+          </div>
+        </div>
+
+        <p class="dash-empty" id="dashEmptyState">
+          مفيش طلبات مسجلة لحد دلوقتي. أول ما حد يأكد طلب هيظهر هنا بكل تفاصيله.
+        </p>
+
+        <div class="table-scroll" id="ordersTableScroll" hidden>
+          <table class="orders-table">
+            <thead>
+              <tr>
+                <th>العميل</th>
+                <th>التليفون</th>
+                <th>العنوان</th>
+                <th>طريقة الدفع</th>
+                <th>الحاجات اللي اشتريت</th>
+                <th>المبلغ</th>
+                <th>الحالة</th>
+                <th>إجراء</th>
+              </tr>
+            </thead>
+            <tbody id="ordersTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- الصفحة 2: صفحة إتمام الطلب المستقلة (تعرض الطريقة المختارة فقط) -->
+    <section class="checkout-page" id="checkoutPage" hidden aria-label="إتمام الطلب والدفع">
+      <div class="checkout-topbar">
+        <div>
+          <p class="eyebrow">CHECKOUT • EGYPTIAN EAGLE</p>
+          <h2>إتمام الطلب</h2>
+        </div>
+
+        <div class="checkout-top-actions">
+          <div class="checkout-summary-pill">
+            <span id="checkoutQtyText">0 قطعة</span>
+            <span>•</span>
+            <strong id="checkoutTotalText">0 ج.م</strong>
+          </div>
+          <button class="back-btn" id="backFromCheckoutBtn" type="button">← رجوع للمتجر</button>
+        </div>
+      </div>
+
+      <!-- أزرار التبديل الحصري بين الطريقتين -->
+      <div class="checkout-method-switcher" role="tablist">
+        <button class="method-switch-btn active" id="switchCashBtn" type="button">
+          الدفع عند الاستلام (كاش)
+        </button>
+        <button class="method-switch-btn" id="switchOnlineBtn" type="button">
+          دفع أونلاين (إنستا باي)
+        </button>
+      </div>
+
+      <div class="single-checkout-wrap">
+
+        <!-- الطريقة الأولى فقط: الدفع عند الاستلام (كاش) -->
+        <div class="checkout-half focused-method" id="cashColumn">
+          <div class="half-head">
+            <span class="half-badge">الدفع عند الاستلام</span>
+            <h3>الدفع كاش لما الأوردر يوصلك</h3>
+            <p>اكتب بياناتك وعنوانك بالتفصيل وأكد الأوردر.</p>
+          </div>
+
+          <form class="checkout-form" id="cashCheckoutForm">
+            <div class="two-cols">
+              <label class="field-group">
+                <span>الاسم الأول</span>
+                <input type="text" id="cashFirstName" placeholder="الاسم الأول" required>
+              </label>
+              <label class="field-group">
+                <span>الاسم الثاني</span>
+                <input type="text" id="cashLastName" placeholder="الاسم الثاني" required>
+              </label>
+            </div>
+
+            <div class="two-cols">
+              <label class="field-group">
+                <span>رقم التليفون</span>
+                <input type="tel" id="cashPhone" placeholder="01xxxxxxxxx" required>
+              </label>
+              <label class="field-group">
+                <span>رقم التليفون البديل (اختياري)</span>
+                <input type="tel" id="cashAltPhone" placeholder="اختياري">
+              </label>
+            </div>
+
+            <label class="field-group">
+              <span>الإيميل (اختياري)</span>
+              <input type="email" id="cashEmail" placeholder="اختياري — example@gmail.com">
+            </label>
+
+            <div class="two-cols">
+              <label class="field-group">
+                <span>المدينة</span>
+                <input type="text" id="cashCity" placeholder="القاهرة / الجيزة / ..." required>
+              </label>
+              <label class="field-group">
+                <span>الشارع</span>
+                <input type="text" id="cashStreet" placeholder="اسم الشارع" required>
+              </label>
+            </div>
+
+            <label class="field-group">
+              <span>العنوان بالتفصيل (الشقة، الدور، العمارة، علامة مميزة)</span>
+              <input type="text" id="cashAddressDetails" placeholder="عمارة رقم ... ، الدور ... ، شقة ..." required>
+            </label>
+
+            <div class="form-error" id="cashErrorMsg" hidden></div>
+
+            <button class="gold-button submit-order-btn" id="confirmCashOrderBtn" type="submit">
+              تأكيد الطلب (دفع كاش)
+            </button>
+          </form>
+        </div>
+
+        <!-- الطريقة الثانية فقط: الدفع أونلاين (إنستا باي) -->
+        <div class="checkout-half focused-method" id="instapayColumn" hidden>
+          <div class="half-head">
+            <span class="half-badge">دفع أونلاين</span>
+            <h3>الدفع أونلاين عبر إنستا باي</h3>
+            <p>حوّل على رقم إنستا باي واكتب بياناتك وارفع سكرين شوت التحويل.</p>
+          </div>
+
+          <form class="checkout-form" id="instapayCheckoutForm" enctype="multipart/form-data">
+            <div class="two-cols">
+              <label class="field-group">
+                <span>الاسم الأول</span>
+                <input type="text" id="instapayFirstName" placeholder="الاسم الأول" required>
+              </label>
+              <label class="field-group">
+                <span>الاسم الثاني</span>
+                <input type="text" id="instapayLastName" placeholder="الاسم الثاني" required>
+              </label>
+            </div>
+
+            <div class="two-cols">
+              <label class="field-group">
+                <span>رقم التليفون</span>
+                <input type="tel" id="instapayPhone" placeholder="01xxxxxxxxx" required>
+              </label>
+              <label class="field-group">
+                <span>رقم التليفون البديل (اختياري)</span>
+                <input type="tel" id="instapayAltPhone" placeholder="اختياري">
+              </label>
+            </div>
+
+            <label class="field-group">
+              <span>الإيميل (اختياري)</span>
+              <input type="email" id="instapayEmail" placeholder="اختياري — example@gmail.com">
+            </label>
+
+            <div class="two-cols">
+              <label class="field-group">
+                <span>المدينة</span>
+                <input type="text" id="instapayCity" placeholder="القاهرة / الجيزة / ..." required>
+              </label>
+              <label class="field-group">
+                <span>الشارع</span>
+                <input type="text" id="instapayStreet" placeholder="اسم الشارع" required>
+              </label>
+            </div>
+
+            <label class="field-group">
+              <span>العنوان بالتفصيل (الشقة، الدور، العمارة، علامة مميزة)</span>
+              <input type="text" id="instapayAddressDetails" placeholder="عمارة رقم ... ، الدور ... ، شقة ..." required>
+            </label>
+
+            <div class="instapay-box">
+              <span>رقم إنستا باي:</span>
+              <div class="instapay-copy-row">
+                <strong dir="ltr" class="instapay-num">01228566755</strong>
+                <button class="copy-num-btn" id="copyInstapayBtn" type="button">نسخ الرقم</button>
+              </div>
+            </div>
+
+            <label class="field-group">
+              <span>المبلغ اللي انت حولته (ج.م)</span>
+              <input type="number" id="instapayAmount" min="1" step="any" placeholder="مثال: 1200" required>
+            </label>
+
+            <label class="field-group">
+              <span>سكرين شوت التحويل</span>
+              <input type="file" id="instapayScreenshot" accept="image/*" required>
+            </label>
+
+            <div class="form-error" id="instapayErrorMsg" hidden></div>
+
+            <button class="gold-button submit-order-btn" id="confirmInstapayOrderBtn" type="submit">
+              تأكيد الطلب (دفع أونلاين)
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- الصفحة 3: صفحة الشكر المستقلة بعد الدفع -->
+    <section class="thankyou-page" id="thankYouPage" hidden aria-label="صفحة الشكر">
+      <div class="thankyou-card">
+        <img class="thankyou-logo" src="./eagle-logo.jpg" alt="لوجو النسر المصري">
+        <p class="eyebrow">EGYPTIAN EAGLE FACTORY</p>
+        <h2>شكرًا لاختيارك النسر المصري!</h2>
+        <p class="thankyou-message" id="thankYouSummary">
+          شكرًا إنك بتشتري مننا من النسر المصري، ميرسي ليك مرة ثانية وثقة غالية بنعتز بيها. طلبك وصلنا وهنتواصل معاك قريبًا.
+        </p>
+        <button class="gold-button thankyou-home-btn" id="backHomeFromThanksBtn" type="button">
+          الرجوع للصفحة الرئيسية
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Cart Backdrop & Drawer -->
+  <div class="cart-backdrop" id="cartBackdrop" hidden></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة المشتريات" aria-hidden="true">
+    <div class="cart-header">
+      <h3>سلة المشتريات</h3>
+      <button class="cart-close" id="closeCartBtn" type="button" aria-label="إغلاق السلة">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty" id="cartEmpty">السلة فاضية حاليًا. اختار أي قطعة تعجبك وضيفها.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span>عدد القطع المختارة:</span>
+        <strong id="cartTotalQty">0 قطعة</strong>
+      </div>
+      <div class="cart-summary-row total">
+        <span>المجموع الكلي:</span>
+        <strong id="cartTotalPrice">0 ج.م</strong>
+      </div>
+
+      <p class="payment-choice-label">عايز تدفع إزاي؟</p>
+
+      <button class="gold-button cart-checkout-btn" id="goCashCheckoutBtn" type="button">
+        دفع كاش (عند الاستلام)
+      </button>
+
+      <button class="outline-pay-btn" id="goOnlineCheckoutBtn" type="button">
+        دفع أونلاين (إنستا باي) ←
+      </button>
+
+      <div class="cart-feedback" id="cartFeedback" hidden></div>
+
+      <button class="cart-clear-btn" id="clearCartBtn" type="button">تفريغ السلة</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer>
+    <a class="footer-brand" id="footerHomeLink" href="#home">النسر المصري</a>
+    <span>© 2026 Egyptian Eagle Factory</span>
+    <div class="footer-links">
+      <a href="https://linktr.ee/Egyptian.Eagle.Factory.EEF?utm_source=linktree_profile_share<sid=d5d21cca-5cc9-449c-823b-0e787bb5261f" target="_blank" rel="noopener">
+        Linktree الرسمي
+      </a>
+      <span>•</span>
+      <a href="https://t.me/EgyptianEagleFactory" target="_blank" rel="noopener">
+        Telegram
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
